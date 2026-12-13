@@ -1,0 +1,71 @@
+Log de Vendas: 
+[0] 31 61 30
+[1] 47 52 35
+[2] 15 55 22
+[3] 7 81 13
+[4] 1 76 44
+[5] 15 85 70
+[6] 24 68 26
+[7] 31 59 14
+[8] 17 52 5
+[9] 29 52 43
+[10] 50 72 25
+[11] 1 76 61
+[12] 98 55 30
+[13] 50 72 18
+[14] 17 81 21
+[15] 15 68 53
+[16] 7 74 9
+[17] 29 55 44
+[18] 47 61 19
+[19] 50 59 18
+
+Catalogo de Produtos: 
+[0] 74 7.00 Marshmallow
+[1] 61 20.00 Cookie
+[2] 52 4.50 Pirulito
+[3] 68 10.00 Chocolate
+[4] 76 8.00 Jelly_Beans
+[5] 81 3.00 Gummy_Bears
+[6] 59 5.00 Mentos
+[7] 85 9.50 Nerds
+[8] 55 2.50 Chicletes
+[9] 72 15.00 Fini
+
+Lista de Vendedores: 
+[0] 1 Joao
+[1] 7 Yejin
+[2] 17 Michele
+[3] 29 Jay
+[4] 15 Mariana
+[5] 31 Crystofer
+[6] 50 Cristina
+[7] 24 Adelina
+[8] 47 Karina
+[9] 98 Rafa
+
+Total geral vendido: R$4858.50
+
+Total de vendas de cada produto: 
+Produto 74 (Marshmallow): R$63.00
+Produto 61 (Cookie): R$980.00
+Produto 52 (Pirulito): R$373.50
+Produto 68 (Chocolate): R$790.00
+Produto 76 (Jelly_Beans): R$840.00
+Produto 81 (Gummy_Bears): R$102.00
+Produto 59 (Mentos): R$160.00
+Produto 85 (Nerds): R$665.00
+Produto 55 (Chicletes): R$240.00
+Produto 72 (Fini): R$645.00
+
+Total de vendas de cada vendedor: 
+Vendedor 1 (Joao): R$840.00
+Vendedor 7 (Yejin): R$102.00
+Vendedor 17 (Michele): R$85.50
+Vendedor 29 (Jay): R$303.50
+Vendedor 15 (Mariana): R$1250.00
+Vendedor 31 (Crystofer): R$670.00
+Vendedor 50 (Cristina): R$735.00
+Vendedor 24 (Adelina): R$260.00
+Vendedor 47 (Karina): R$537.50
+Vendedor 98 (Rafa): R$75.00
